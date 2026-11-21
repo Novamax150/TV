@@ -1841,7 +1841,7 @@ http://45.163.139.42:8000/play/a02r/index.m3u8
 http://45.163.139.42:8000/play/a02t/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/sgRDRBK.jpg" group-title="Costa Rica", Canal KMK
-https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.tvn14.com/wp-content/uploads/2023/03/cropped-logo.png" group-title="Costa Rica", TVN 14
 https://tvn14-21fa4.kxcdn.com/TVN/CH14.stream_720p/playlist.m3u8
@@ -1861,8 +1861,8 @@ https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/obTnd32.png" group-title="Costa Rica", Sarapiqui TV
 http://tiquiciatv.com:1935/stv/envivo/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/7WetNukK6uLOqYpVhPhaRkZsgpNcDhIjbUrf2CDJ.jpg" group-title="Costa Rica", Casino TV Limon
-https://183.bozztv.com/giatv/giatv-ctvlimon/ctvlimon/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://staytv.cr/wp-content/uploads/Staytv.png" group-title="Costa Rica", Stay TV
+https://tv.staytv.cr/live/abc123.m3u8
 
 #EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/KQIDLVaSczYcos3uuJHWezHG2uP2M50JGR45beX0.jpg" group-title="Costa Rica", Antena Seis
 https://video1.azulstream.com:8081/antenaseistv/tracks-v1a1/mono.m3u8
@@ -1876,8 +1876,8 @@ http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Lj2jRn3.png" group-title="Costa Rica", Nicoya TV 
 https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/pu1FekotUO22xwemJs3uzfMQYdu3uzYrwdmb5UM0.png" group-title="Costa Rica", Canal 10 CR
-https://acceso.mediosdecostarica.com:3606/hybrid/play.m3u8
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/xDNFccSNRKWN8wrhYN9EdpHfMrTrYbQHAy6Sl8fk.png" group-title="Costa Rica", SVCR
+https://acceso.mediosdecostarica.com:3134/live/sstv2372live.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/EBtgnxR.png" group-title="Costa Rica", 360 RFTV 
 https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
@@ -1900,9 +1900,6 @@ https://videohd.live:19360/8076/8076.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5xw86wu.png" group-title="Costa Rica", Los Santos TV
 https://lstv.duckdns.org:449/hls/lstv.m3u8
 
-#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/CghxleQvunv8jL00P7zVQgFBn6MiUMgQ0cf6WGM5.jpg" group-title="Costa Rica", Retrox TV 
-https://lbgo.bozztv.com/ssh101/ssh101/sternblink/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OpHYYZA.png" group-title="Costa Rica", TvSur CR
 https://k20.usastreams.com:8081/tvsur/index.m3u8
 
@@ -1915,6 +1912,9 @@ https://cloudvideo.servers10.com:8081/8030/index.m3u8
 #EXTINF:-1 tvg-logo="https://impactchannelcr.com/wp-content/uploads/2025/10/Logo-Negro.png" group-title="Costa Rica", Impact Channel
 https://5fe2654d6127d.streamlock.net/impactchannel/videoimpactchannel/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/5LVxsUeJoEk6qIyAct4JcpyiroUt3twaF6h7udsB.png" group-title="Costa Rica", Caribe TV
+https://tv2.bitstreaming.net:3430/servilinklive/servilinklive.m3u8
+
 #EXTINF:-1 tvg-logo="https://megatvcr.net/images/logo-mega.png" group-title="Costa Rica", Mega TV CR
 https://stream.enlineatv.net/hls/megatvcr/index.m3u8
 
@@ -1925,7 +1925,7 @@ https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F2rdjwJ.png" group-title="Costa Rica", RetroTV Palmares CR
-https://live20.bozztv.com/akamaissh101/ssh101/tvretropalm2020/chunks.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/XvktUBB.jpg" group-title="Costa Rica", Zurqui TV
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
@@ -1934,7 +1934,7 @@ https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/QD9JDBkR1eLhnUD2etTFeU2kIbMRvk6ALMzVO89S.jpg" group-title="Costa Rica", Super Canal
-https://video20.klm99.com:3107/live/supercanallive.m3u8
+https://183.giatvcdn.com/giatv/giatv-Supercanal/Supercanal/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://colosalstereo.com/wp-content/uploads/2025/11/LOGO-RADIO-BLANCO.png" group-title="Costa Rica" group-title="Musicales", Colosal Radio
 https://5d16127744872.streamlock.net/canal3/canal3/playlist.m3u8
@@ -1942,7 +1942,7 @@ https://5d16127744872.streamlock.net/canal3/canal3/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/i3YwORV.png" group-title="Costa Rica" group-title="Musicales", Radio 88 Stereo CR
 https://s1.tvdatta.com:3972/live/88stereolive.m3u8
 
-#EXTINF:-1 tvg-logo="https://gextv.com/LOGO-WHITE.png" group-title="Costa Rica", Gex TV
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/8iHYicxzpdVyQEXaNa8uGkdpJSpTNd3EyJWzYelz.jpg" group-title="Costa Rica", GAM TV
 https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/LmHO7ZKaDTE1Aviy9p3oPfduWcjgR1iTfwROUEgv.jpg" group-title="Costa Rica", Retro TV Online
