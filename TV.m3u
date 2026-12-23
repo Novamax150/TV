@@ -90,27 +90,6 @@ https://f731ead539e447dfa2866e8f589da1ed.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/633-294x165-FFFFFF.jpg" group-title="Entretenimiento", Miami TV Latino
 https://6478139b04f94cf6a3e52c06b84c8d48.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-latino/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3469-960x540-000000.jpg" group-title="Entretenimiento", Miami TV Life
-https://3b3df95821f549fa8df20812c44194a5.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-life/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="España", iProTV 
-https://59ec5453559f0.streamlock.net/iprotv/iprotv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3466-320x180-000000.jpg" group-title="Entretenimiento", Miami TV Gold
-https://8f4cbe9fa8d44aa3bfd4283527a9effd.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast_gold/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61eSdW1MsgL.png" group-title="Entretenimiento", Miami TV Events
-https://59ec5453559f0.streamlock.net/EVENTS/smil:14589/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61eSdW1MsgL.png" group-title="Entretenimiento", Miami TV kids
-https://59ec5453559f0.streamlock.net/miamitvkids/KIDS/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3814-800x450-FFFFFF.jpg" group-title="Entretenimiento", Miami TV Food
-https://e2b6254ec8264c0285fb156949d4e791.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-foods/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3470-320x180-000000.jpg" group-title="Entretenimiento", Miami TV Health
-https://008819cfebb1436da073a4acab4dcaa6.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-health/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61eSdW1MsgL.png" group-title="Entretenimiento", Hilton Miami Aventura
 https://758bbcb0a0c14193b004f3f776a56cab.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/hilton/playlist.m3u8
 
@@ -2080,7 +2059,7 @@ https://amixtv.com:8081/talangavision/tracks-v1a1/mono.ts.m3u8
 https://stream.giostreaming.app/canal11/canal11.m3u8
 
 #EXTINF:-1 tvg-logo="https://alba-sv-c12.cdn.mediatiquepress.com/wp-content/uploads/2025/08/cropped-favicon-1-150x150.png" group-title="America Central", Canal 12 SV 
-http://181.119.210.234:4000/play/a02z/index.m3u8
+https://d2lh5ywamq4db9.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/voyVP6X.png" group-title="America Central", canal 19 SV
 https://liveassets.encoders.immergo.tv/megasvision/uvod-live-encoder-1day/mgvchannel19/0/streamPlaylist.m3u8
@@ -2399,13 +2378,13 @@ http://190.93.224.42/WILLAX/index.m3u8
 https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eUzYZfg.png", ATV
-https://d19e55ehz2il4i.cloudfront.net/ts:abr.m3u8
+http://190.93.224.42/ATV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fY9256H.png", ATV+ 
-https://d26l0c7cli5gzs.cloudfront.net/ts:abr.m3u8
+https://d78vtpc9oym5t.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/LnyVa5H.png", ATV Sur
-https://dnhmqt6n0lkaq.cloudfront.net/ts:abr.m3u8
+https://d1f32mvepnjt0h.cloudfront.net/0_3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/Global_logo_2019.png", Global
 https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
@@ -2616,8 +2595,8 @@ https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/5194tl8duqL.png" group-title="España", Hola Play
 https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4vcGzcC.png" group-title="España", Fibwi
-https://hostcdn3.fibwi.com/fibwi_diario/index.fmp4.m3u8
+#EXTINF:-1 tvg-logo="" group-title="España", iProTV 
+https://59ec5453559f0.streamlock.net/iprotv/iprotv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RP8VcqZ.png" group-title="España", Canal Taronja
 https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
@@ -2812,6 +2791,27 @@ U.S.A.
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOGQAns.png" group-title="USA", Atlanta Channel
 http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg" group-title="USA", Miami TV
+https://43d129f5f27a459c9905c5e874866316.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/VivaLive-MiamiTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3469-960x540-000000.jpg" group-title="USA", Miami TV Life
+https://3b3df95821f549fa8df20812c44194a5.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-life/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3466-320x180-000000.jpg" group-title="USA", Miami TV Gold
+https://8f4cbe9fa8d44aa3bfd4283527a9effd.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast_gold/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61eSdW1MsgL.png" group-title="USA", Miami TV Events
+https://59ec5453559f0.streamlock.net/EVENTS/smil:14589/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61eSdW1MsgL.png" group-title="USA", Miami TV kids
+https://59ec5453559f0.streamlock.net/miamitvkids/KIDS/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3814-800x450-FFFFFF.jpg" group-title="USA", Miami TV Food
+https://e2b6254ec8264c0285fb156949d4e791.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-foods/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3470-320x180-000000.jpg" group-title="USA", Miami TV Health
+https://008819cfebb1436da073a4acab4dcaa6.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-health/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/I/61fGOE9wmuL.png", Beach TV Panama City
 http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
@@ -5038,14 +5038,14 @@ https://rpn3.bozztv.com/dvrfl07/ushba-t8/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo=""  group-title="+18", F Channel
 https://fl1004.bozztv.com/ushba-m5/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg" group-title="+18", Miami TV
-https://43d129f5f27a459c9905c5e874866316.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/VivaLive-MiamiTV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg" group-title="+18", Miami TV Models
-https://158c4a71a80948ceb6c3c0696f90f164.mediatailor.us-east-2.amazonaws.com/v1/manifest/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-models/b26fd7a0-0450-4ba7-91e7-68564a8ef5d1/0.m3u8
+https://webstream.miamitv.com/miamitvmodels/_definst_/models/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg" group-title="+18", Miami TV Fashion
-https://cd3ab99e1e2247709dfc4c19848e7915.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-fashion/playlist.m3u8
+https://webstream.miamitv.com/miamitvfashion/_definst_/fashion/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg"  group-title="+18", Miami TV SunBeach
 https://59ec5453559f0.streamlock.net/sunbeachtv/smil:WEB/.m3u8
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/1609-294x165-FFFFFF.jpg"  group-title="+18", Miami TV Jenny Live
+https://webstream.miamitv.com/JennyLive/_definst_/JennyLive/playlist.m3u8
 
 #EXTINF:-1,Playboy HD
 http://191.97.15.251:8000/play/a01y/index.m3u8
