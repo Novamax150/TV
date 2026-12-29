@@ -171,6 +171,25 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/3wqeGXM.png" group-title="Kids/Geek", Filmrise Anime
 https://dvu7aia8rjlfm.cloudfront.net/4.m3u8
 
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6254598f5083f800076d8563/colorLogoPNG_1792528902585.png" group-title="Kids/Geek", Bob Esponja 24/7
+https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6824cda00101510f9eeaa011/colorLogoPNG_1750110888810.png" group-title="Kids/Geek", Nick Clasico
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/645952687cb4b100084ed52e/colorLogoPNG_1754038340046.png" group-title="Kids/Geek", Nick Toons
+https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/6322099c822bbc00074857db/colorLogoPNG_1767810452010.png" group-title="Kids/Geek", Padrinos Magicos 24/7
+https://jmp2.uk/plu-6322099c822bbc00074857db.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcde2ac4bc6c500094ab45b/colorLogoPNG.png" group-title="Kids/Geek", Junior
+https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5fab09a8749b1a00077d35d2/colorLogoPNG_1749640834707.png" group-title="Kids/Geek", Nick Teen
+https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8
+
+
 
 ---------------------------------------------------
 Cine y series
@@ -469,6 +488,14 @@ https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Deportes", Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG_1777492822828.png" group-title="", Futbol
+https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
+
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5fab09a8749b1a00077d35d2/colorLogoPNG_1749640834707.png" group-title="", Claro Sports Fast
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CSZ8D47.png" group-title="Deportes", Azteca Deportes Network Fast
 https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
