@@ -489,7 +489,6 @@ https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="Deportes", Real Madrid TV
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
-
 #EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG_1777492822828.png" group-title="Deportes", Futbol
 https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
 
@@ -1792,18 +1791,27 @@ Costa Rica
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Nn8BtH5.png" group-title="Costa Rica", CDR Canal 2 
+https://ddycmnicl95kp.cloudfront.net/live/8z1ixxkvuft1/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Nn8BtH5.png" group-title="Costa Rica", CDR Canal 2 Op 2
 http://45.163.139.42:8000/play/a04x/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.roku.com/developer_channels/prod/a876b5631717b555cd4a977f934fe601882292c052bf6b6ab989b534e953e4f5.png" group-title="Costa Rica", OPA
 https://5fe2654d6127d.streamlock.net/genteopabackup/videogenteopabackup/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES4-150x84.png" group-title="Costa Rica", Repretel Canal 4 
+https://ddycmnicl95kp.cloudfront.net/live/1a04m9qnerwa/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES4-150x84.png" group-title="Costa Rica", Repretel Canal 4 Op 2
 http://45.163.139.42:8000/play/a02p/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ46GHTH/SC.jpg" group-title="Costa Rica", Super 5 TV
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES6-150x84.png" group-title="Costa Rica", Repretel Canal 6 
+https://ddycmnicl95kp.cloudfront.net/live/w0wu3g4t42xb/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES6-150x84.png" group-title="Costa Rica", Repretel Canal 6 Op2
 http://45.163.139.42:8000/play/a02o/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static3.teletica.com/Files/Sizes/2024/4/5/teletica7_717404571_380x260.png" group-title="Costa Rica", Teletica 7
@@ -1820,8 +1828,10 @@ https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TLM592m.png" group-title="Costa Rica", Unife CR
 
-
 #EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES11-150x84.png" group-title="Costa Rica", Repretel Canal 11
+https://ddycmnicl95kp.cloudfront.net/live/ez84cni2g3hk/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://alba-cr-repretel.cdn.mediatiquepress.com/wp-content/uploads/2024/11/LOGOS_CANALES11-150x84.png" group-title="Costa Rica", Repretel Canal 11 Op2
 http://45.163.139.42:8000/play/a03a/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://gxtra-cr-extratv.cdn.mediatiquepress.com/wp-content/uploads/2024/10/logo-Extra-tv-blanco-1-e1728675680531-150x32.png" group-title="Costa Rica", Extra TV
