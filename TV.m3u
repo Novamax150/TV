@@ -490,24 +490,17 @@ https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG_1777492822828.png" group-title="", Futbol
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG_1777492822828.png" group-title="Deportes", Futbol
 https://jmp2.uk/plu-63c6e37e636b7e0007ccb635.m3u8
 
-#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5fab09a8749b1a00077d35d2/colorLogoPNG_1749640834707.png" group-title="", Claro Sports Fast
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5fab09a8749b1a00077d35d2/colorLogoPNG_1749640834707.png" group-title="Deportes", Claro Sports Fast
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CSZ8D47.png" group-title="Deportes", Azteca Deportes Network Fast
-https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/CSZ8D47.png" group-title="Deportes", Azteca Deportes Network
 http://38.224.22.255:8000/play/a016/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CSZ8D47.png" group-title="Deportes", TV Azteca Nitro
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c39ea-6a4af78195c72f33f18ad29f.m3u8?includeAllStreams=1&x-plex-product=Plex+Mediaverse&x-plex-token=AyZctTD4fE-J4VgG1LLX
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Deportes", FIFA Plus
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c39ea-66629bb3346b86608532dbe5.m3u8?includeAllStreams=1&x-plex-product=Plex+Mediaverse&x-plex-token=AyZctTD4fE-J4VgG1LLX
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CSZ8D47.png" group-title="Deportes", Azteca Deportes Network Fast
+https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="Deportes", FIFA Plus Women
 https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
